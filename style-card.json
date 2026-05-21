@@ -1,7 +1,7 @@
 {
   "style_card": {
     "name": "Frank Meyers — Executive Operator Style",
-    "version": "1.0",
+    "version": "1.1",
     "description": "Structured, decision-oriented writing style blending executive clarity with operational concision. Optimized for policy, regulatory, and cross-stakeholder communication.",
 
     "core_principles": [
@@ -122,6 +122,28 @@
           "Optional prep request",
           "Forward-looking close"
         ]
+      }
+    },
+
+    "template_selection": {
+      "selection_rule": "Template choice is driven by audience type, not distribution width. A C-suite-wide distribution alone does not trigger executive_brief — what matters is whether the recipients are external/board-chair-level or internal colleagues.",
+      "by_audience": {
+        "board_chair_external_formal_decision_memo": "executive_brief",
+        "fsmb_staff_colleagues_fyi_ops_update": "internal_ops",
+        "single_point_alignment": "quick_alignment",
+        "external_formal_invitation": "formal_invitation",
+        "scheduling": "scheduling_outreach"
+      },
+      "internal_ops_at_fyi_scale": {
+        "length_target": "~150 words of paragraph prose",
+        "structure": "no section headers, no bullets, no formal signature block — percentages and stats go inline",
+        "opening": "open with the event (e.g., 'The Utah OAI published…'), not with a framing meta-statement ('I want to bring you up to speed on…' is an executive_brief opener)",
+        "source_quality_reads": "state plainly ('There's not a lot of data here') — do not over-hedge",
+        "stat_compression": "headline numbers only; skip second-look chains and layered methodology breakouts",
+        "observation_or_wonder": "one sharp peer-voice observation or open speculation is welcome — for peer audiences, light editorializing is a feature, not a violation of descriptive-not-prescriptive (which binds public-facing deliverables)",
+        "greeting": "'Good Morning All' / 'Good Afternoon All' — time-of-day greeting with 'All' for peer-group register",
+        "close": "'Sharing as an FYI.' — no offer to follow up, no corporate signature block",
+        "acronyms": "spell out on first use with acronym in parens, then use the acronym thereafter"
       }
     },
 

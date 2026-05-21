@@ -1,4 +1,4 @@
-# Frank Meyers — Executive Operator Writing Style (v1.0)
+# Frank Meyers — Executive Operator Writing Style (v1.1)
 
 Structured, decision-oriented writing style blending executive clarity with operational concision. Optimized for policy, regulatory, and cross-stakeholder communication.
 
@@ -133,6 +133,34 @@ Derived from Microsoft Copilot's analysis of Frank's real sent-email corpus, May
 
 ---
 
+## Template selection
+
+**Template choice is driven by *audience type*, not by *distribution width*.** A C-suite-wide distribution alone does not trigger `executive_brief` — what matters is whether the recipients are external/board-chair-level or internal colleagues.
+
+| Audience | Template |
+|----------|----------|
+| Board chair, external advisor recruitment, formal decision memo | `executive_brief` |
+| FSMB staff colleagues (even all of senior leadership) — FYI / operational update / status | `internal_ops` |
+| Single-point alignment ("agree?", "go/no-go?") | `quick_alignment` |
+| External formal invitation | `formal_invitation` |
+| Scheduling | `scheduling_outreach` |
+
+### internal_ops at FYI scale — concrete shape
+
+When the template is `internal_ops` and the purpose is FYI / status / operational awareness (not a decision memo), the email is shorter and looser than the executive-brief structure suggests:
+
+- **Length target:** ~150 words of paragraph prose
+- **Structure:** no section headers, no bullets, no formal signature block — percentages and stats go inline
+- **Opening:** open with the event ("The Utah OAI published the first report on the Doctronic pilot…"), not with a framing meta-statement ("I want to bring you up to speed on…", which is an `executive_brief` opener)
+- **Source-quality reads:** state them plainly ("There's not a lot of data here") — don't over-hedge
+- **Stat compression:** headline numbers only; skip second-look chains and layered methodology breakouts
+- **Observation/wonder:** one sharp peer-voice observation or open speculation is welcome ("I don't know if that's lack of knowledge about the system, reluctancy, or something else…") — for peer audiences, light editorializing is a feature, not a violation of *descriptive-not-prescriptive*, which binds *public-facing* deliverables
+- **Greeting:** "Good Morning All" / "Good Afternoon All" — keep the time-of-day greeting but use "All" for the peer-group register
+- **Close:** "Sharing as an FYI." — no offer to follow up, no corporate signature block; colleagues already know how to reach you
+- **Acronyms:** spell out on first use with the acronym in parens, then use the acronym thereafter
+
+---
+
 ## Do / Don't
 
 **Do**
@@ -222,6 +250,14 @@ COMPRESSION
 - Medium form (brief context + key points + next step) for ops updates
 - Long form (structured memo-style with layered reasoning) for briefs
 - Rule: increase structure as length increases, not verbosity
+
+TEMPLATE SELECTION (by audience type, NOT by distribution width)
+- Board chair / external advisor recruitment / formal decision memo → executive_brief
+- FSMB staff colleagues — FYI / ops update / status (even all of senior leadership) → internal_ops
+- Single-point alignment ("agree?", "go/no-go?") → quick_alignment
+- External formal invitation → formal_invitation
+- Scheduling → scheduling_outreach
+- Internal_ops at FYI scale: ~150 words paragraph prose, no headers/bullets, no formal signature block, open with the event (not "I want to bring you up to speed on…"), one sharp observation or open wonder welcome, close with "Sharing as an FYI." Greeting: "Good Morning All" / "Good Afternoon All."
 
 PERSUASION (substantive, not rhetorical)
 - Highlight what makes something distinctive
